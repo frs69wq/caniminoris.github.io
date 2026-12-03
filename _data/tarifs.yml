@@ -1,8 +1,8 @@
 balades:
   occasionnelles:
-    "30mn": 8
-    "1h": 15
-    "2h": 25
+    "30mn": 10
+    "1h": 18
+    "2h": 30
   regulieres:
     "30mn": 7
     "1h": 13
@@ -17,8 +17,8 @@ balades:
     "2h": 180
 visites:
   chiens:
-    "30mn": 8
-    "vacances": "25 € / jour"
-    "1h": 15
+    "30mn": 10
+    "vacances": "30 € / jour"
+    "1h": 18
   chats_NAC:
     "unique": "15 € / visite"
